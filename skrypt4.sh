@@ -28,5 +28,16 @@ if [ "$1" == "--init" ]; then
 fi
 
 
+if [ "$1" == "--error" ] || [ "$1" == "-e" ]; then
+  n=${2:-100}
+  for ((i=1;i<=n;i++))
+  do
+    mkdir -p error$i
+    echo "To jest plik error$i utworzony przez skrypt4.sh $(date)" > error$i/error$i.txt
+  done
+fi
+
+
+
 
  
