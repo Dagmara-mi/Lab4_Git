@@ -20,4 +20,13 @@ if [ "$1" == "--help" ] || [ "$1" == "-h" ]; then
   echo "--help - pokazuje pomoc"
 fi
 
+
+if [ "$1" == "--init" ]; then
+  git clone https://github.com/Dagmara-mi/Lab4_Git.git cloned_repo
+  export PATH=$PATH:$(pwd)/cloned_repo
+  echo "Repo sklonowane i dodane do PATH"
+fi
+
+
+
  
